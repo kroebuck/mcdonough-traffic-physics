@@ -20,15 +20,15 @@ Built in pure **Python / NumPy**, this project bridges **microscopic Newtonian c
 ## Visual Results
 
 ### 1. Red-Light Queue Shockwave & Rarefaction Fan
-![Time-Space Shockwave Diagram](time_space_shockwave.png)
+![Time-Space Shockwave Diagram](./time_space_shockwave.png?raw=true)
 *Time–space vehicle trajectories colored by instantaneous speed (mph). Stopping at the red signal (t = 20--65 s) triggers a backward-propagating braking shockwave (w ≈ -6.4 ft/s), while signal release at t = 65 s generates a forward-accelerating rarefaction fan governed by headway T = 1.5 s.*
 
 ### 2. Multi-Cycle Spillback Sensitivity (`Rocky Fork Blvd` → `GA-54`)
-![Spillback Comparison](spillback_comparison.png)
+![Spillback Comparison](./spillback_comparison.png?raw=true)
 *Comparison of queue evolution across three green-split ratios (\(g/C \in \{0.55, 0.45, 0.38\}\)) over a 4,800 ft corridor segment.*
 
 ### 3. Emergent Fundamental Diagram & Rankine–Hugoniot Chord
-![Fundamental Diagram](fundamental_diagram.png)
+![Fundamental Diagram](./fundamental_diagram.png?raw=true)
 *Macroscopic Flow–Density (q--k) curve reconstructed from periodic ring-road equilibria, overlaid with the Rankine–Hugoniot shockwave chord connecting the GDOT operating state (22.4 veh/mi, 1,007 veh/hr) to standstill jam density (236.7 veh/mi).*
 
 ---
