@@ -20,7 +20,7 @@ Built in pure **Python / NumPy**, this project bridges **microscopic Newtonian c
 ## Visual Results
 
 ### 1. Red-Light Queue Shockwave & Rarefaction Fan
-![Time-Space Shockwave Diagram](./time_space_shockwave.png?raw=true)
+![Time-Space Shockwave Diagram](./time_space_shockwave.png?v=2)
 *Time–space vehicle trajectories colored by instantaneous speed (mph). Stopping at the red signal (t = 20--65 s) triggers a backward-propagating braking shockwave (w ≈ -6.4 ft/s), while signal release at t = 65 s generates a forward-accelerating rarefaction fan governed by headway T = 1.5 s.*
 
 ### 2. Multi-Cycle Spillback Sensitivity (`Rocky Fork Blvd` → `GA-54`)
